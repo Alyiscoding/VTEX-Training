@@ -2,13 +2,9 @@
   "name": "node-backend-service",
   "version": "1.0.0",
   "private": true,
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "dependencies": {},
   "devDependencies": {
-    "@types/node": "^12.0.0",
-    "@vtex/api": "6.51.3",
-    "typescript": "3.9.7"
+    "@types/node": "^20.0.0",
+    "@vtex/api": "^7.0.0",
+    "typescript": "5.5.3"
   }
 }

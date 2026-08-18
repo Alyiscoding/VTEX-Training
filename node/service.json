@@ -5,12 +5,8 @@
   "minReplicas": 2,
   "maxReplicas": 10,
   "routes": {
-    "products": {
-      "path": "/_v/api/saphire/products",
-      "public": true
-    },
-    "status": {
-      "path": "/_v/api/saphire/status",
+    "hello": {
+      "path": "/_v/api/saphire/hello",
       "public": true
     }
   }
