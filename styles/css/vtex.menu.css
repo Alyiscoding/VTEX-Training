@@ -1,0 +1,37 @@
+/* Saphire Store Category Menu Styling */
+.menuItem--category-menu {
+  margin: 0 16px;
+}
+
+.menuItemLink--category-menu {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #475569;
+  text-decoration: none;
+  padding: 12px 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.menuItemLink--category-menu:hover {
+  color: #0f52ba;
+  border-bottom-color: #0f52ba;
+}
+
+/* Specific styling for 'Sale' highlighted item */
+.menuItemLink--category-menu:global(.vtex-menu-2-x-menuItemLink--highlight) {
+  color: #e11d48 !important;
+}
+
+.menuItemLink--category-menu:global(.vtex-menu-2-x-menuItemLink--highlight):hover {
+  border-bottom-color: #e11d48 !important;
+}
+
+.menuItemLink--category-menu:global(.vtex-menu-2-x-menuItemLink--highlight)::after {
+  content: "🔥";
+  margin-left: 4px;
+  font-size: 12px;
+}

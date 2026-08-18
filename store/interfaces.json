@@ -1,0 +1,10 @@
+{
+  "custom-announcement-bar": {
+    "component": "CustomAnnouncementBar",
+    "render": "client"
+  },
+  "custom-countdown": {
+    "component": "CustomCountdown",
+    "render": "client"
+  }
+}

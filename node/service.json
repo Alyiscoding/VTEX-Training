@@ -1,0 +1,17 @@
+{
+  "memory": 256,
+  "ttl": 10,
+  "timeout": 10,
+  "minReplicas": 2,
+  "maxReplicas": 10,
+  "routes": {
+    "products": {
+      "path": "/_v/api/saphire/products",
+      "public": true
+    },
+    "status": {
+      "path": "/_v/api/saphire/status",
+      "public": true
+    }
+  }
+}

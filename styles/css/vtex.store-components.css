@@ -1,0 +1,73 @@
+/* Custom styling for Saphire Deal Info Cards */
+.infoCardContainer--saphire-deal-card {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  background-color: #ffffff;
+  border: 1px solid #f1f5f9;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-bottom: 24px;
+}
+
+.infoCardContainer--saphire-deal-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(15, 82, 186, 0.08);
+}
+
+.infoCardImageContainer--saphire-deal-card {
+  width: 50%;
+  overflow: hidden;
+}
+
+.infoCardImage--saphire-deal-card {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.infoCardContainer--saphire-deal-card:hover .infoCardImage--saphire-deal-card {
+  transform: scale(1.05);
+}
+
+.infoCardTextContainer--saphire-deal-card {
+  width: 50%;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.infoCardHeadline--saphire-deal-card {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+}
+
+.infoCardSubhead--saphire-deal-card {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #64748b;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+}
+
+.infoCardCallActionContainer--saphire-deal-card :global(.vtex-button) {
+  background-color: #0f52ba !important;
+  border-color: #0f52ba !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  transition: background-color 0.2s ease, transform 0.2s ease !important;
+}
+
+.infoCardCallActionContainer--saphire-deal-card :global(.vtex-button):hover {
+  background-color: #0d47a1 !important;
+  border-color: #0d47a1 !important;
+  transform: translateY(-1px);
+}

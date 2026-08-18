@@ -1,0 +1,83 @@
+/* Custom styling for Saphire Homepage Title and Subtitle */
+.container--homepage-title {
+  margin-top: 60px;
+  margin-bottom: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.headingLevel1--homepage-title {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.paragraph--homepage-title {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Footer text styles */
+.container--footer-title {
+  margin-top: 16px;
+  margin-bottom: 12px;
+}
+
+.paragraph--footer-title {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.container--footer-description-text {
+  margin-top: 16px;
+}
+
+.paragraph--footer-description-text {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.container--footer-desc {
+  margin-bottom: 16px;
+}
+
+.paragraph--footer-desc {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.container--footer-copyright-text {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.paragraph--footer-copyright-text {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #94a3b8;
+  margin: 0;
+}

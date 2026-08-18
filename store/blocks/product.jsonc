@@ -1,0 +1,103 @@
+{
+  "store.product": {
+    "children": [
+      "flex-layout.row#product-breadcrumb",
+      "flex-layout.row#product-main",
+      "flex-layout.row#product-description"
+    ]
+  },
+  "flex-layout.row#product-breadcrumb": {
+    "props": {
+      "marginTop": 4
+    },
+    "children": ["breadcrumb"]
+  },
+  "flex-layout.row#product-main": {
+    "props": {
+      "colGap": 7,
+      "rowGap": 7,
+      "marginTop": 4,
+      "marginBottom": 7,
+      "paddingTop": 7,
+      "paddingBottom": 7
+    },
+    "children": [
+      "flex-layout.col#product-image",
+      "flex-layout.col#product-details"
+    ]
+  },
+  "flex-layout.col#product-image": {
+    "props": {
+      "width": "60%",
+      "rowGap": 0
+    },
+    "children": ["product-images"]
+  },
+  "product-images": {
+    "props": {
+      "displayThumbnailsArrows": true,
+      "thumbnailsOrientation": "horizontal"
+    }
+  },
+  "flex-layout.col#product-details": {
+    "props": {
+      "preventVerticalStretch": true,
+      "rowGap": 0,
+      "width": "40%"
+    },
+    "children": [
+      "product-name",
+      "product-identifier.product",
+      "product-rating-summary",
+      "flex-layout.row#product-price-row",
+      "sku-selector",
+      "product-quantity",
+      "flex-layout.row#buy-button-row",
+      "shipping-simulator"
+    ]
+  },
+  "flex-layout.row#product-price-row": {
+    "props": {
+      "marginTop": 5,
+      "marginBottom": 5
+    },
+    "children": ["product-price"]
+  },
+  "product-price": {
+    "props": {
+      "showSavings": true,
+      "showListPrice": true
+    }
+  },
+  "sku-selector": {
+    "props": {
+      "variationsSpacing": 3,
+      "showValueForVariation": "image"
+    }
+  },
+  "flex-layout.row#buy-button-row": {
+    "props": {
+      "marginTop": 6,
+      "marginBottom": 5
+    },
+    "children": ["buy-button"]
+  },
+  "buy-button": {
+    "props": {
+      "isOneClickBuy": false
+    }
+  },
+  "flex-layout.row#product-description": {
+    "props": {
+      "marginTop": 8,
+      "marginBottom": 8
+    },
+    "children": ["flex-layout.col#product-description-col"]
+  },
+  "flex-layout.col#product-description-col": {
+    "children": [
+      "product-description",
+      "product-specifications"
+    ]
+  }
+}

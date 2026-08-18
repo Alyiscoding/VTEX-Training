@@ -1,0 +1,301 @@
+{
+  "store.home": {
+    "blocks": [
+      "custom-announcement-bar",
+      "list-context.image-list#hero-banner",
+      "rich-text#brand-intro",
+      "custom-countdown",
+      "rich-text#new-arrivals-title",
+      "list-context.product-list#new-arrivals",
+      "rich-text#featured-title",
+      "list-context.product-list#featured",
+      "flex-layout.row#deals",
+      "rich-text#reviews-title",
+      "flex-layout.row#reviews"
+    ]
+  },
+  "list-context.image-list#hero-banner": {
+    "children": [
+      "slider-layout#hero-banner-slider"
+    ],
+    "props": {
+      "height": 720,
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1920&auto=format&fit=crop&q=80",
+          "mobileImage": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&auto=format&fit=crop&q=80",
+          "description": "Premium luxury fashion collection banner"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1920&auto=format&fit=crop&q=80",
+          "mobileImage": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&auto=format&fit=crop&q=80",
+          "description": "Designer jewelry and accessories banner"
+        }
+      ]
+    }
+  },
+  "slider-layout#hero-banner-slider": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "infinite": true,
+      "showNavigationArrows": "desktopOnly",
+      "blockClass": "carousel",
+      "autoplay": {
+        "timeout": 5000,
+        "stopOnHover": true
+      }
+    }
+  },
+  "rich-text#brand-intro": {
+    "props": {
+      "text": "# Saphire Boutique\nDiscover timeless elegance and luxury styles.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-1",
+      "blockClass": "homepage-title"
+    }
+  },
+  "flex-layout.row#deals": {
+    "children": [
+      "info-card#deal1",
+      "info-card#deal2"
+    ],
+    "props": {
+      "blockClass": "deals-row",
+      "colGap": 5,
+      "rowGap": 5,
+      "marginTop": 6,
+      "marginBottom": 6,
+      "preventHorizontalStretch": false
+    }
+  },
+  "info-card#deal1": {
+    "props": {
+      "id": "info-card-deal1",
+      "isFullModeStyle": false,
+      "textPosition": "left",
+      "imageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop&q=80",
+      "headline": "Saphire Elegance",
+      "subhead": "Discover our signature luxury collection crafted for elegance.",
+      "callToActionText": "Shop Collection",
+      "callToActionUrl": "/saphire-collection",
+      "blockClass": "saphire-deal-card",
+      "textAlignment": "left"
+    }
+  },
+  "info-card#deal2": {
+    "props": {
+      "id": "info-card-deal2",
+      "isFullModeStyle": false,
+      "textPosition": "left",
+      "imageUrl": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&auto=format&fit=crop&q=80",
+      "headline": "Diamond Collection",
+      "subhead": "Up to 40% off on selected summer apparel. Refresh your wardrobe.",
+      "callToActionText": "Explore Deals",
+      "callToActionUrl": "/deals",
+      "blockClass": "saphire-deal-card",
+      "textAlignment": "left"
+    }
+  },
+  "rich-text#new-arrivals-title": {
+    "props": {
+      "text": "## New Arrivals",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-2",
+      "blockClass": "shelf-title"
+    }
+  },
+  "list-context.product-list#new-arrivals": {
+    "blocks": [
+      "product-summary.shelf"
+    ],
+    "children": [
+      "slider-layout#products-slider"
+    ],
+    "props": {
+      "orderBy": "OrderByReleaseDateDESC",
+      "hideUnavailableItems": false,
+      "maxItems": 8
+    }
+  },
+  "rich-text#featured-title": {
+    "props": {
+      "text": "## Featured Masterpieces",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-2",
+      "blockClass": "shelf-title"
+    }
+  },
+  "list-context.product-list#featured": {
+    "blocks": [
+      "product-summary.shelf"
+    ],
+    "children": [
+      "slider-layout#products-slider"
+    ],
+    "props": {
+      "orderBy": "OrderByTopSaleDESC",
+      "hideUnavailableItems": false,
+      "maxItems": 8
+    }
+  },
+  "slider-layout#products-slider": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 3,
+        "phone": 1
+      },
+      "infinite": true,
+      "showNavigationArrows": "always",
+      "blockClass": "products-slider"
+    }
+  },
+  "rich-text#reviews-title": {
+    "props": {
+      "text": "## Customer Reviews",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-2",
+      "blockClass": "reviews-title"
+    }
+  },
+  "flex-layout.row#reviews": {
+    "children": [
+      "flex-layout.col#review-card-1",
+      "flex-layout.col#review-card-2",
+      "flex-layout.col#review-card-3"
+    ],
+    "props": {
+      "blockClass": "reviews-row",
+      "colGap": 6,
+      "rowGap": 6,
+      "marginTop": 6,
+      "marginBottom": 8,
+      "preventHorizontalStretch": false
+    }
+  },
+  "flex-layout.col#review-card-1": {
+    "children": [
+      "rich-text#review-rating-1",
+      "rich-text#review-text-1",
+      "rich-text#review-author-1"
+    ],
+    "props": {
+      "blockClass": "review-card-col",
+      "width": "33%",
+      "preventVerticalStretch": true
+    }
+  },
+  "rich-text#review-rating-1": {
+    "props": {
+      "text": "★★★★★",
+      "blockClass": "review-rating",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#review-text-1": {
+    "props": {
+      "text": "\"The craftsmanship of the jewelry is absolutely stunning. I get compliments every time I wear my Saphire necklace!\"",
+      "blockClass": "review-text",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#review-author-1": {
+    "props": {
+      "text": "**Sophia R.**",
+      "blockClass": "review-author",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "flex-layout.col#review-card-2": {
+    "children": [
+      "rich-text#review-rating-2",
+      "rich-text#review-text-2",
+      "rich-text#review-author-2"
+    ],
+    "props": {
+      "blockClass": "review-card-col",
+      "width": "33%",
+      "preventVerticalStretch": true
+    }
+  },
+  "rich-text#review-rating-2": {
+    "props": {
+      "text": "★★★★★",
+      "blockClass": "review-rating",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#review-text-2": {
+    "props": {
+      "text": "\"Exquisite customer service and rapid delivery. The packaging itself was a work of art, and the apparel fits perfectly!\"",
+      "blockClass": "review-text",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#review-author-2": {
+    "props": {
+      "text": "**Alexander V.**",
+      "blockClass": "review-author",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "flex-layout.col#review-card-3": {
+    "children": [
+      "rich-text#review-rating-3",
+      "rich-text#review-text-3",
+      "rich-text#review-author-3"
+    ],
+    "props": {
+      "blockClass": "review-card-col",
+      "width": "33%",
+      "preventVerticalStretch": true
+    }
+  },
+  "rich-text#review-rating-3": {
+    "props": {
+      "text": "★★★★★",
+      "blockClass": "review-rating",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#review-text-3": {
+    "props": {
+      "text": "\"Finding sustainable high-end fashion is difficult, but Saphire checks all the boxes. Extremely pleased with my purchase.\"",
+      "blockClass": "review-text",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#review-author-3": {
+    "props": {
+      "text": "**Emily K.**",
+      "blockClass": "review-author",
+      "font": "t-body",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  }
+}

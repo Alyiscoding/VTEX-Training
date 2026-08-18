@@ -1,0 +1,225 @@
+{
+  "footer": {
+    "blocks": [
+      "footer-layout.desktop",
+      "footer-layout.mobile"
+    ]
+  },
+  "footer-layout.desktop": {
+    "children": [
+      "flex-layout.row#footer-links",
+      "flex-layout.row#footer-bottom"
+    ]
+  },
+  "footer-layout.mobile": {
+    "children": [
+      "flex-layout.row#footer-links-mobile",
+      "flex-layout.row#footer-bottom"
+    ]
+  },
+  "flex-layout.row#footer-links": {
+    "props": {
+      "blockClass": "footer-links-row",
+      "paddingTop": 8,
+      "paddingBottom": 8,
+      "colGap": 6
+    },
+    "children": [
+      "flex-layout.col#footer-brand",
+      "flex-layout.col#footer-support",
+      "flex-layout.col#footer-about",
+      "flex-layout.col#footer-newsletter"
+    ]
+  },
+  "flex-layout.col#footer-brand": {
+    "props": {
+      "width": "30%",
+      "blockClass": "footer-brand-col"
+    },
+    "children": [
+      "image#footer-logo",
+      "rich-text#footer-description"
+    ]
+  },
+  "image#footer-logo": {
+    "props": {
+      "width": 140,
+      "src": "assets/saphire-logo.png",
+      "alt": "Saphire Logo",
+      "blockClass": "footer-logo"
+    }
+  },
+  "rich-text#footer-description": {
+    "props": {
+      "text": "Saphire offers handcrafted jewelry, premium apparel, and elegant accessories for the modern wardrobe. Experience timeless luxury and quality craftsmanship.",
+      "blockClass": "footer-description-text"
+    }
+  },
+  "flex-layout.col#footer-support": {
+    "props": {
+      "width": "20%"
+    },
+    "children": [
+      "rich-text#footer-support-title",
+      "vtex.menu:menu#footer-support-menu"
+    ]
+  },
+  "rich-text#footer-support-title": {
+    "props": {
+      "text": "Customer Support",
+      "blockClass": "footer-title"
+    }
+  },
+  "vtex.menu:menu#footer-support-menu": {
+    "props": {
+      "orientation": "vertical"
+    },
+    "children": [
+      "menu-item#faq",
+      "menu-item#shipping",
+      "menu-item#returns"
+    ]
+  },
+  "menu-item#faq": {
+    "props": {
+      "id": "menu-item-faq",
+      "type": "custom",
+      "itemProps": {
+        "type": "internal",
+        "href": "/faq",
+        "text": "FAQs"
+      }
+    }
+  },
+  "menu-item#shipping": {
+    "props": {
+      "id": "menu-item-shipping",
+      "type": "custom",
+      "itemProps": {
+        "type": "internal",
+        "href": "/shipping",
+        "text": "Shipping & Delivery"
+      }
+    }
+  },
+  "menu-item#returns": {
+    "props": {
+      "id": "menu-item-returns",
+      "type": "custom",
+      "itemProps": {
+        "type": "internal",
+        "href": "/returns",
+        "text": "Returns & Exchanges"
+      }
+    }
+  },
+  "flex-layout.col#footer-about": {
+    "props": {
+      "width": "20%"
+    },
+    "children": [
+      "rich-text#footer-about-title",
+      "vtex.menu:menu#footer-about-menu"
+    ]
+  },
+  "rich-text#footer-about-title": {
+    "props": {
+      "text": "About Saphire",
+      "blockClass": "footer-title"
+    }
+  },
+  "vtex.menu:menu#footer-about-menu": {
+    "props": {
+      "orientation": "vertical"
+    },
+    "children": [
+      "menu-item#our-story",
+      "menu-item#sustainability"
+    ]
+  },
+  "menu-item#our-story": {
+    "props": {
+      "id": "menu-item-our-story",
+      "type": "custom",
+      "itemProps": {
+        "type": "internal",
+        "href": "/our-story",
+        "text": "Our Story"
+      }
+    }
+  },
+  "menu-item#sustainability": {
+    "props": {
+      "id": "menu-item-sustainability",
+      "type": "custom",
+      "itemProps": {
+        "type": "internal",
+        "href": "/sustainability",
+        "text": "Sustainability"
+      }
+    }
+  },
+  "flex-layout.col#footer-newsletter": {
+    "props": {
+      "width": "30%",
+      "blockClass": "footer-newsletter-col"
+    },
+    "children": [
+      "rich-text#footer-newsletter-title",
+      "rich-text#footer-newsletter-desc",
+      "newsletter"
+    ]
+  },
+  "rich-text#footer-newsletter-title": {
+    "props": {
+      "text": "Newsletter",
+      "blockClass": "footer-title"
+    }
+  },
+  "rich-text#footer-newsletter-desc": {
+    "props": {
+      "text": "Subscribe to receive updates, access to exclusive deals, and more.",
+      "blockClass": "footer-desc"
+    }
+  },
+  "flex-layout.row#footer-bottom": {
+    "props": {
+      "blockClass": "footer-bottom-row",
+      "paddingTop": 4,
+      "paddingBottom": 4
+    },
+    "children": [
+      "rich-text#copyright"
+    ]
+  },
+  "rich-text#copyright": {
+    "props": {
+      "text": "© 2026 Saphire Store. All Rights Reserved. Powered by VTEX.",
+      "blockClass": "footer-copyright-text",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  },
+  "flex-layout.row#footer-links-mobile": {
+    "props": {
+      "blockClass": "footer-links-row-mobile",
+      "paddingTop": 6,
+      "paddingBottom": 6
+    },
+    "children": [
+      "flex-layout.col#footer-mobile-container"
+    ]
+  },
+  "flex-layout.col#footer-mobile-container": {
+    "children": [
+      "image#footer-logo",
+      "rich-text#footer-description",
+      "rich-text#footer-support-title",
+      "vtex.menu:menu#footer-support-menu",
+      "rich-text#footer-about-title",
+      "vtex.menu:menu#footer-about-menu",
+      "rich-text#footer-newsletter-title",
+      "newsletter"
+    ]
+  }
+}

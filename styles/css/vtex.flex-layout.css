@@ -1,0 +1,34 @@
+/* Custom styling for Saphire Flex Layout Rows */
+.row--footer-links-row {
+  border-top: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+  padding: 60px 40px;
+  margin-top: 60px;
+}
+
+.row--footer-bottom-row {
+  background-color: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+  padding: 16px 40px;
+}
+
+.row--footer-links-row-mobile {
+  border-top: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+  padding: 40px 20px;
+  margin-top: 40px;
+}
+
+.row--footer-links-row :global(.vtex-menu-2-x-menuItemLink) {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+  padding: 6px 0;
+  display: block;
+  transition: color 0.2s ease;
+}
+
+.row--footer-links-row :global(.vtex-menu-2-x-menuItemLink):hover {
+  color: #0f52ba;
+}
