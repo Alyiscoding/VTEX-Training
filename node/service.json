@@ -8,6 +8,30 @@
     "hello": {
       "path": "/_v/api/saphire/hello",
       "public": true
+    },
+    "products": {
+      "path": "/_v/api/saphire/products",
+      "public": true
+    },
+    "productById": {
+      "path": "/_v/api/saphire/products/:id",
+      "public": true
+    },
+    "productBySlug": {
+      "path": "/_v/api/saphire/products/slug/:slug",
+      "public": true
+    },
+    "productByRef": {
+      "path": "/_v/api/saphire/products/ref/:refCode",
+      "public": true
+    },
+    "productByBrand": {
+      "path": "/_v/api/saphire/products/brand/:brandId",
+      "public": true
+    },
+    "productByCategory": {
+      "path": "/_v/api/saphire/products/category/:categoryId",
+      "public": true
     }
   }
 }

@@ -10,6 +10,11 @@
     "strict": false
   },
   "include": [
-    "./**/*"
+    "**/*.ts",
+    "**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "package.json"
   ]
 }

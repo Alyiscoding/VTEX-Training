@@ -13,6 +13,29 @@
   "scripts": {
     "postreleasy": "vtex publish --verbose"
   },
+  "policies": [
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "{{account}}.vtexcommercestable.com.br",
+        "path": "/api/catalog_system/*"
+      }
+    },
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "portal.vtexcommercestable.com.br",
+        "path": "/api/catalog_system/*"
+      }
+    },
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "api.vtex.com",
+        "path": "/api/catalog_system/*"
+      }
+    }
+  ],
   "dependencies": {
     "vtex.store": "2.x",
     "vtex.store-header": "2.x",
