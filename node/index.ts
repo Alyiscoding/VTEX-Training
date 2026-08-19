@@ -11,6 +11,7 @@ import {
   searchByRef,
   searchByBrand,
   searchByCategory,
+  getRandomQuote,
 } from './middlewares'
 
 const TIMEOUT_MS = 2000
@@ -53,5 +54,6 @@ export default new Service({
     productByRef: [errorHandler, searchByRef],
     productByBrand: [errorHandler, searchByBrand],
     productByCategory: [errorHandler, searchByCategory],
+    quote: [errorHandler, getRandomQuote],
   },
 })

@@ -11,7 +11,8 @@
       "list-context.product-list#featured",
       "flex-layout.row#deals",
       "rich-text#reviews-title",
-      "flex-layout.row#reviews"
+      "flex-layout.row#reviews",
+      "custom-quote"
     ]
   },
   "list-context.image-list#hero-banner": {

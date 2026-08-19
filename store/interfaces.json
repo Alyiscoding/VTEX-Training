@@ -18,5 +18,9 @@
   "custom-product-listing": {
     "component": "CustomProductListing",
     "render": "client"
+  },
+  "custom-quote": {
+    "component": "CustomQuote",
+    "render": "client"
   }
 }

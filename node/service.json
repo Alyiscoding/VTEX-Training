@@ -32,6 +32,10 @@
     "productByCategory": {
       "path": "/_v/api/saphire/products/category/:categoryId",
       "public": true
+    },
+    "quote": {
+      "path": "/_v/api/saphire/quote",
+      "public": true
     }
   }
 }

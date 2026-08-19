@@ -34,6 +34,13 @@
         "host": "api.vtex.com",
         "path": "/api/catalog_system/*"
       }
+    },
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "zenquotes.io",
+        "path": "/*"
+      }
     }
   ],
   "dependencies": {
